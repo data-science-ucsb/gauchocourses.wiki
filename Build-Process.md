@@ -1,5 +1,3 @@
-# Copied from old repo, please edit as needed
-
 The project is structured as two Maven modules, `frontend` and `backend`. These modules can be built and individually or together.
 
 ## Full Build
