@@ -14,7 +14,7 @@ Install the following development tools. Links are provided with instructions fo
 
 - [Node and npm ](https://nodejs.org/en/)
 - [Java 8](https://adoptium.net/temurin/releases?version=8) (There's an OS selector on the left/)
-- [Maven 3](https://www.baeldung.com/install-maven-on-windows-linux-mac)
+- [Maven 3](https://mkyong.com/maven/install-maven-on-mac-osx/)
 - [Git](https://help.github.com/en/github/getting-started-with-github/set-up-git)
 - [GitHub Desktop](https://desktop.github.com/) Optional but highly recommended
 
