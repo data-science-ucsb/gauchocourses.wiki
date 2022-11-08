@@ -1,5 +1,7 @@
 ## Starting the dev environment
 
+If this is your very first time running the app locally, run `npm install` from the `frontend` directory to install the Node.js dependencies.
+
 From the frontend directory, run `npm run dev`. This will start a local development server at [`http://localhost:8080`](http://localhost:8080). This is the [webpack dev server]((https://webpack.js.org/configuration/dev-server/)), and it will hot reload your changes to any files under `frontend/` when you save them. The configuration for this is in `frontend/vue.config.js`.
 
 The `npm run dev` command also starts the backend at [`http://localhost:8088`](http://localhost:8088). Notice that this port is different from the one used by the Webpack dev server. Your terminal will show the output for both of these processes.
