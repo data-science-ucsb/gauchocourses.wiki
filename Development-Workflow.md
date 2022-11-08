@@ -1,6 +1,18 @@
 ## Starting the dev environment
 
+### First-time setup
+
 If this is your very first time running the app locally, run `npm install` from the `frontend` directory to install the Node.js dependencies.
+
+Also, you'll need to set these environment variables for the UCSB API and the Google OAuth app. These are secret values, so don't check them into the code.
+
+- `GAUCHOCOURSES_PROXY_API_KEY_VALUE`
+- `GOOGLE_OAUTH_CLIENT_ID_DEV`
+- `GOOGLE_OAUTH_CLIENT_SECRET_DEV`
+
+These are read from the env vars at runtime, see the `application.properties` files in the [`resources/`](https://github.com/data-science-ucsb/gauchocourses/tree/main/backend/src/main/resources) directory for more context.
+
+### Running the dev servers
 
 From the frontend directory, run `npm run dev`. This will start a local development server at [`http://localhost:8080`](http://localhost:8080). This is the [webpack dev server]((https://webpack.js.org/configuration/dev-server/)), and it will hot reload your changes to any files under `frontend/` when you save them. The configuration for this is in `frontend/vue.config.js`.
 
