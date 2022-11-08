@@ -4,7 +4,7 @@
 
 If this is your very first time running the app locally, run `npm install` from the `frontend` directory to install the Node.js dependencies.
 
-Also, you'll need to set these environment variables for the UCSB API and the Google OAuth app. These are secret values, so don't check them into the code.
+Also, you'll need to set these environment variables for the UCSB API and the Google OAuth app. These are secret values, so don't check them into the code. You can get these from your project manager.
 
 - `GAUCHOCOURSES_PROXY_API_KEY_VALUE`
 - `GOOGLE_OAUTH_CLIENT_ID_DEV`
