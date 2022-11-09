@@ -12,7 +12,7 @@ This page explains how to get your computer set up for the project. You will ins
 
 Install the following development tools. Links are provided with instructions for Mac, Linux, and Windows. These tools are required to build and run the application locally.
 
-- [Node and npm ](https://nodejs.org/en/)
+- [Node and npm ](https://nodejs.org/en/). The application was written with Node 12
 - [Java 8](https://adoptium.net/temurin/releases?version=8) (There's an OS selector on the left/)
 - [Maven 3](https://mkyong.com/maven/install-maven-on-mac-osx/)
 - [Git](https://help.github.com/en/github/getting-started-with-github/set-up-git)
