@@ -22,7 +22,7 @@ The `npm run dev` command also starts the backend at [`http://localhost:8088`](h
 
 ### Authentication/authorization on the local dev environment
 
-If you want to test any authentication flows locally, you will need to go to the backend server on port 8088 and authenticate there. Then you can jump back to port 808 for the hot reloading. This is because the authentication is session-based, so once you are logged in on port 8088, the auth cookie will be sent along with any requests to the backend server since both servers are on port 8080.
+If you want to test any authentication flows locally, you will need to go to the backend server on port 8088 and authenticate there. Then you can jump back to port 8080 for the hot reloading. This is because the authentication is session-based, so once you are logged in on port 8088, the auth cookie will be sent along with any requests to the backend server since both servers are on port 8080.
 
 ## Contributing 
 
